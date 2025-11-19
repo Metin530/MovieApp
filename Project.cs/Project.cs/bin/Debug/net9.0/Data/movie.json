@@ -1,0 +1,14 @@
+﻿[
+  {
+    "Genre": 0,
+    "Watched": false,
+    "Title": "prison break",
+    "Year": 2014
+  },
+  {
+    "Genre": -1,
+    "Watched": false,
+    "Title": "Titanic",
+    "Year": 1997
+  }
+]

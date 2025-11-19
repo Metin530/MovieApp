@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\METIN\\source\\repos\\Project.cs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\models\\media.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\services\\moviemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\data\\movie.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\project.cs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\project.cs.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|c:\\users\\metin\\source\\repos\\project.cs\\project.cs\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4763FFE1-F446-4B1B-8DD7-DCA42B39DDF3}|Project.cs\\Project.cs.csproj|solutionrelative:project.cs\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Media.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Media.cs",
+              "RelativeDocumentMoniker": "Project.cs\\Models\\Media.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Media.cs",
+              "RelativeToolTip": "Project.cs\\Models\\Media.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:35:21.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Project.cs\\Models\\Movie.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Movie.cs",
+              "RelativeToolTip": "Project.cs\\Models\\Movie.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T19:35:13.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "movie.json",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Data\\movie.json",
+              "RelativeDocumentMoniker": "Project.cs\\Data\\movie.json",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Data\\movie.json",
+              "RelativeToolTip": "Project.cs\\Data\\movie.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-13T08:51:31.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Program.cs",
+              "RelativeDocumentMoniker": "Project.cs\\Program.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Program.cs",
+              "RelativeToolTip": "Project.cs\\Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADIAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:50:31.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MovieManager.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Services\\MovieManager.cs",
+              "RelativeDocumentMoniker": "Project.cs\\Services\\MovieManager.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Services\\MovieManager.cs",
+              "RelativeToolTip": "Project.cs\\Services\\MovieManager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAADoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:50:22.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Project.cs.csproj",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Project.cs.csproj",
+              "RelativeDocumentMoniker": "Project.cs\\Project.cs.csproj",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Project.cs.csproj",
+              "RelativeToolTip": "Project.cs\\Project.cs.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-13T08:49:46.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Project.cs\\Models\\Genre.cs",
+              "ToolTip": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Models\\Genre.cs",
+              "RelativeToolTip": "Project.cs\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:49:42.845Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WxqXflOO7Kw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\METIN\\source\\repos\\Project.cs\\Project.cs\\Project.cs.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\METIN\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
